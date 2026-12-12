@@ -144,6 +144,9 @@ h2 {
 .hero-section h1{
  color: var(--verde);
 }
+.button{
+  margin-top: 27px;
+}
 @media (min-width: 900px) {
   h1 { font-size: 74px; }
   #sobre h2, h2 { font-size: 64px; }
@@ -151,9 +154,9 @@ h2 {
   p { font-size: 18px; }            
 }
 
-button{
+.primary, .secundary {
+  color: black;
   background-color: var(--verde);
-  margin-top: 10px;
   padding: 8px 30px;
   text-decoration: none;
   border: 1px solid var(--verde);
