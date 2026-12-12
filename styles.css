@@ -23,10 +23,13 @@ body {
     color: var(--branco);
     font-family: var(--font-main);
 }
-h2{
-  color: var(--verde);
-  text-align: center; 
+h2 {
+  color: var(--branco);
+  text-align: center;
   margin-bottom: 6px;
+}
+.h2-verde{
+  color: var(--verde);
 }
 
 
@@ -126,20 +129,6 @@ h2{
   }
   }
 
-@media (min-width: 900px) {
-  h1 {
-    font-size: 74px;
-  }
-  #sobre h2, h2{
-    font-size: 64px;
-  }
-  h3 {
-    font-size: 54px;
-  }
-  p{
-    font-size: 44px;
-  }
-}
 .hero {
     background-image: linear-gradient(rgba(10, 15, 28, 0.85), rgba(10, 15, 28, 0.90)), url('img/hero.jpg');
     background-size: cover;
@@ -155,6 +144,13 @@ h2{
 .hero-section h1{
  color: var(--verde);
 }
+@media (min-width: 900px) {
+  h1 { font-size: 74px; }
+  #sobre h2, h2 { font-size: 64px; }
+  .sv-card h3 { font-size: 22px; }   
+  p { font-size: 18px; }            
+}
+
 button{
   background-color: var(--verde);
   margin-top: 10px;
@@ -178,7 +174,7 @@ button{
 .card-container h2{
   font-size: 26px;
   margin-top: 30px;
-  color: var(--verde);
+  color: var(--branco);
 }
 .card {
   background-color: var(--card-bg);
@@ -186,6 +182,67 @@ button{
   border-radius: 12px;
   margin: 10px 30px;
   padding: 20px 20px;
+}
+#plano {
+  padding: 80px 5%;
+  text-align: center;
+}
+.popular-tag{
+  color: black;
+  background-color: var(--verde);
+  padding: 0 15px;
+  border-radius: 50px;
+}
+.plano-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+#pupular {
+  border: 2px solid var(--verde);
+}
+.plano {
+  padding: 25px;
+  border-radius: 18px;
+  border: 2px solid var(--border-color); 
+  display: flex; 
+  flex-direction: column;
+  align-items: flex-start;
+  
+}
+.plano-b{
+  padding: 25px;
+  border-radius: 18px;
+  border: 2.5px solid var(--verde); 
+  display: flex; 
+  flex-direction: column;
+  align-items: flex-start;
+}
+.plano h3, .plano-b h3{
+  font-size: 22px;
+  color: var(--branco);
+}
+.plano a, .plano li, .plano-b a, .plano-b li{
+  color: var(--text-secondary);
+}
+.plano h4, .plano-b h4{
+  color: var(--verde);
+  font-size: 30px;
+  margin: 25px 0; 
+}
+.plano ul, .plano-b ul{
+  text-align: left;
+  padding-left: 20px;
+  line-height: 2;
+}
+.plano a, .plano-b a{
+  margin-top: auto;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--verde);
+  border-radius: 30px;
+  color: var(--verde);
+  text-decoration: none;
 }
 .sv-card-container {
     display: grid;
@@ -207,6 +264,17 @@ button{
   text-align: center;
 }
 @media (max-width: 600px) {
+  .plano-container{
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    display: flex;
+    gap: 18px;
+    padding: 20px 5px 35px;
+  }
+  .plano, .plano-b{
+    flex: 0 0 280px;
+  }
+  
     .sv-card-container {
         grid-template-columns: 1fr;
     }
@@ -248,7 +316,7 @@ button{
 #contacto{
   background-image: linear-gradient(to right ,var(--card-bg), rgba(0,0,0,1.0), rgba(0,0,0,0.8));
   width: 100%;
-  height: 50vh;
+  max-height: 50vh;
 }
 #contacto p{
   margin-left: 12px;
@@ -279,7 +347,7 @@ button{
   color: white;
 }
 .h3{
-  color: var(--braco);
+  color: var(--branco);
   font-size: 17px;
 }
 .h2 {
@@ -290,7 +358,7 @@ footer{
   background-color: black;
   width: 100%;
   height: 12px;
-  font-size: 10px;
+  font-size: 8px;
   text-align: end;
   color: var(--text-secondary);
 }
