@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://0xmob-ctrl.github.io/0xMoB-DEV/sitemap.xml
